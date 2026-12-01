@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-29",
+  "generated": "2026-12-01",
   "policy": "one-ayat-one-primary-owner",
-  "ownerCount": 106,
+  "ownerCount": 110,
   "owners": {
     "1:1": 1,
     "1:2": 1,
@@ -109,7 +109,11 @@
     "50:23": 60,
     "50:24": 60,
     "50:25": 60,
-    "50:26": 60
+    "50:26": 60,
+    "50:27": 61,
+    "50:28": 61,
+    "50:29": 61,
+    "50:30": 61
   },
   "companionSessions": {
     "016": [
