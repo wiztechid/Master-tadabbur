@@ -1,12 +1,12 @@
-# Current Checkpoint — Session 061 Queued (2026-12-01)
+# Current Checkpoint — Session 061 Published (2026-12-01)
 
-**Status:** D1 authority: 60 published sessions · 1 queued (Session 061 for 2026-12-01 06:00 WITA) · 106 published-owned ayat · frozen landing template v1.4.
+**Status:** D1 authority: 61 published sessions · 0 queued · 110 published-owned ayat · frozen landing template v1.4.
 
-Session 061 covers Qaf 50:27–30. D1 readback confirmed exactly one queued row at `2026-11-30T22:00:00.000Z`, with `validation_json={}` and `attempt_count=0`. Its bilingual ID/EN landing and reader follow the frozen v1.4 contract; objective preflight passed, including language separation, metadata/schema/hreflang, owner links, source links, reader parity, minimum lengths, and separate 1200×630 PNG assets. Browser review is **VISUAL PENDING**.
+Session 061 (Qaf 50:27–30) was published by the TadabburLife Worker for 2026-12-01 06:00 WITA. D1 records `status=published`, `validation_json={"passed":true,"errors":[],"checked_at":"2026-11-30T22:00:35.000Z"}`, and `attempt_count=1`. Qaf 50:27–30 are now registered to Session 061; the repository progress and ownership files are synchronized to D1's 110 unique ownership rows.
 
-The Worker must perform runtime validation and publish automatically. Do not describe Session 061 as published, add its verses to ownership registries, or claim production URL or Telegram delivery verification until D1 publication records and live checks confirm them. The queued verses remain excluded from `data/quran-progress.json` and `data/ayat-ownership.json`; both registries remain synchronized to the 60 published sessions and 106 D1 ownership rows.
+The session passed objective template, language, source, deduplication, and PNG checks before queueing. Browser review remained **VISUAL PENDING**. Production routes and Telegram delivery are not stated as verified in this checkpoint; confirm them against live responses and the D1 publication log before claiming either.
 
-Primary source checks for Session 061: Quran.com Indonesian Qaf passage (Kemenag translation), Quran.com Legacy Qaf passage (Sahih International), and Tafsir Ibn Kathir references in the bilingual pages.
+Primary sources recorded for Session 061: Quran.com Indonesian Qaf passage (Kementerian Agama translation), Quran.com Legacy Qaf passage (Sahih International), and Tafsir Ibn Kathir.
 
 ---
 
