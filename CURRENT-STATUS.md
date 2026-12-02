@@ -1,16 +1,17 @@
-# Current Checkpoint — Session 064 Queued (2026-12-02)
+# Current Checkpoint — Session 065 Queued (2026-12-03)
 
-**Status:** D1 authority: highest published Session 063 · 1 queued session (Session 064) · 120 published-owned ayat · frozen landing template v1.4.
+**Status:** Cloudflare D1 authority: 64 published sessions · 1 queued (Session 065 for 06:00 WITA) · 125 published-owned ayat · frozen landing template v1.4.
 
-Session 063 (Qaf 50:36–40) is published at 2026-12-02T06:00:40Z. D1 records `status=published`, validation passed, `attempt_count=1`, and `telegram_sent=1`. Its five verses are registered to Session 063. The repository progress and ownership registries now match all 120 rows in D1 `verse_ownership`: 63 published sessions are represented in `data/quran-progress.json`, and `data/ayat-ownership.json` has 120 unique owners. Queued verses are excluded.
+Session 064 (Qaf 50:41–45) was published by the TadabburLife Worker at 2026-12-02T09:00:24Z. D1 records `status=published`, `validation_json={"passed":true,"errors":[],"checked_at":"2026-12-02T09:00:24.000Z"}`, `attempt_count=1`, and `telegram_sent=1`. Both production routes returned HTTP 200, and their document titles matched the published D1 metadata. Its five verses are now registered to Session 064.
 
-Session 064 (Qaf 50:41–45) is queued for 2026-12-02 17:00 WITA (`2026-12-02T09:00:00.000Z`). D1 readback confirms one row for Session 064 and the slot, with `status=queued`, `validation_json={}`, and `attempt_count=0`. Its payload is 250,640 bytes. Qaf 50:41–45 were unowned at preflight and remain excluded from the published-only registries until the Worker publishes successfully. No active Worker run existed for the slot at insertion.
+The repository’s published-only registries were synchronized from D1 after Session 064 publication: `data/quran-progress.json` now records Sessions 001–064, and `data/ayat-ownership.json` contains 125 unique owners matching all D1 `verse_ownership` rows. Session 065’s queued verse, Al-Mulk 67:2, remains excluded until the Worker publishes it.
 
-Session 064 passed frozen-shell, language-specific CSS path, metadata/schema/hreflang, localized UI, reader parity, owner-link, source-label, sacred-text, uniqueness, minimum-length, and PNG signature/dimension gates. ID/EN landing HTML is 15,901/15,675 characters; reader HTML is 11,608/11,354 characters. The two distinct OG PNGs are 1200×630. Primary sources: Bimas Islam Kemenag’s Qaf portal for Arabic and Indonesian translation, Quran.com Legacy for Sahih International, and Tafsir Ibn Kathir on Quran.com. Browser rendering is **VISUAL PENDING**. Session 064 is not yet published or production-verified; wait for D1 validation and verify both live language routes before making those claims.
+Session 065 (Al-Mulk 67:2) is queued for 2026-12-03 06:00 WITA (`2026-12-02T22:00:00.000Z`). D1 readback confirms exactly one row for Session 065 and that slot, with `status=queued`, `validation_json={}`, `attempt_count=0`, and a 368,916-byte payload. The pre-insert checks found no existing Session 065 row, no occupied slot, no owner or queued/published use of Al-Mulk 67:2, and no active Worker run. The verse remains unowned in published registries until Worker publication.
 
-The pre-insert check found no Session 064 row, no occupied 17:00 WITA slot, no active Worker run for that slot, and no existing owner for Qaf 50:41–45. Cross-references point to the published owners for Qaf 50:36–40 (Session 063) and Qaf 50:31–35 (Session 062).
+Session 065 passed the frozen v1.4 candidate-page contract QC (2/2 generated ID/EN pages), localized metadata/schema/hreflang and navigation checks, exact landing-reader parity, language review, six legal links, owner link to Al-Hasyr 59:18 (Session 030), source access, Arabic verification, deduplication, length, and PNG signature/dimension gates. ID/EN landing HTML is 15,060/14,380 characters; reader HTML is 10,848/10,150 characters. Separate ID/EN OG PNGs are 1200×630 with valid PNG signatures (103,411/134,098 bytes). Primary sources: Bimas Islam Kemenag for Arabic and Indonesian translation, Quran.com Legacy for the Sahih International excerpt, and Tafsir Ibn Kathir on Quran.com. Browser rendering is **VISUAL PENDING**. Session 065 is not yet published or production-verified; confirm D1 validation and both live routes before making those claims.
 
 ---
+
 
 # Current Checkpoint — Session 061 Published (2026-12-01)
 
