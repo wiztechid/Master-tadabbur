@@ -1,12 +1,14 @@
-# Current Checkpoint — Session 062 Queued (2026-12-02)
+# Current Checkpoint — Session 063 Queued (2026-12-02)
 
-**Status:** D1 authority: 61 published sessions · 1 queued session · 110 published-owned ayat · frozen landing template v1.4.
+**Status:** D1 authority: highest published Session 062 · 1 queued session (Session 063) · 115 published-owned ayat · frozen landing template v1.4.
 
-Session 062 (Qaf 50:31–35) is queued in Cloudflare D1 for the TadabburLife Worker slot at 2026-12-02 06:00 WITA (2026-12-01T22:00:00.000Z). D1 readback confirms exactly one matching row with `status=queued`, `validation_json={}`, and `attempt_count=0`. The Worker has not published it yet. Qaf 50:31–35 remain absent from `verse_ownership` and both repository ownership registries until publication succeeds.
+Session 062 (Qaf 50:31–35) published at 2026-12-01T22:00:35Z. D1 records `status=published`, validation passed, and Telegram delivery confirmed (`telegram_sent=1`). Its five verses are registered to Session 062. The repository progress and ownership registries now match all 115 rows in D1 `verse_ownership`: 62 published sessions are represented in `data/quran-progress.json`, and `data/ayat-ownership.json` has 115 unique owners.
 
-The published-state registries remain synchronized with D1: 61 published sessions and 110 unique owned ayat. `data/quran-progress.json` ends at Session 061; `data/ayat-ownership.json` has 110 owners, and its verse-to-owner pairs match D1 exactly. No queued ayat were added to either registry.
+Session 063 (Qaf 50:36–40) is queued for 2026-12-02 14:00 WITA (`2026-12-02T06:00:00.000Z`). D1 readback confirms exactly one row for Session 063 and the slot, with `status=queued`, `validation_json={}`, and `attempt_count=0`. No active Worker run existed for the slot at insertion. Qaf 50:36–40 were unowned and remain excluded from both published-only registries until the Worker publishes successfully.
 
-Session 062 passed the objective frozen-template, metadata/schema/hreflang, language, landing-reader parity, owner-link, source, sacred-text, uniqueness, minimum-length, and PNG signature/dimension checks before insertion. The primary references are Quran.com Indonesian Qaf 50:31–35, Quran.com Legacy with Sahih International Qaf 50:31–35, Tafsir Ibn Kathir on Qaf 50:30–35, and the Bimas Islam Al-Qur’an portal. Browser review remains **VISUAL PENDING**. Production URLs and Telegram delivery must be checked after the Worker publishes; do not describe either as verified before then.
+Session 063 passed the pre-insert frozen-shell, metadata/schema/hreflang, separate-language, reader parity, owner-link, source-label, sacred-text, uniqueness, minimum-length, and PNG signature/dimension gates. Both OG assets are distinct PNG files at 1200×630. Primary sources: Quran.com Qaf 50:36–40 (Indonesian Ministry of Religious Affairs translation), Sahih International on Quran.com Legacy, the Bimas Islam Kemenag Al-Qur’an portal, and Tafsir Ibn Kathir on Quran.com. Browser rendering is **VISUAL PENDING**. Do not report Session 063 as published, production-verified, or Telegram-delivered until D1 and live routes confirm those results.
+
+The pre-insert uniqueness check found no Session 063 row, no occupied 14:00 WITA slot, no active slot run, and no existing owner for Qaf 50:36–40. Cross-references point to the published owner pages for Qaf 50:31–35 (Session 062) and Qaf 50:27–30 (Session 061).
 
 ---
 

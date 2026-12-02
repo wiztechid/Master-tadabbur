@@ -662,6 +662,23 @@
           "ownerSession": 58
         }
       ]
+    },
+    {
+      "id": 62,
+      "ayat": [
+        "50:31-35"
+      ],
+      "mode": "owner",
+      "crossReferences": [
+        {
+          "ayat": "50:27-30",
+          "ownerSession": 61
+        },
+        {
+          "ayat": "50:23-26",
+          "ownerSession": 60
+        }
+      ]
     }
   ]
 }
