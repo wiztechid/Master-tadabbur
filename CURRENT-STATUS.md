@@ -1,3 +1,18 @@
+# Current Checkpoint — Session 069 Queued (2026-12-04)
+
+**D1 authority:** highest published session 068 · one queued session (069) · 129 published-owned ayat · frozen landing template v1.4.
+
+Session 068 (Al-Mulk 67:5) is published. D1 records both language rows as published at `2026-12-03T09:00:24.000Z`; its latest publication log has `validation_json.passed=true`, `attempt_count=1`, and `telegram_sent=1`. Its Indonesian and English production routes were verified in the preceding run: [Indonesian](https://tadabburlife.com/tadabbur/068/) and [English](https://tadabburlife.com/en/tadabbur/068/).
+
+The prior repository checkpoint still marked Session 068 queued, and both registries stopped at 128 owned ayat. They are synchronized to D1: `quran-progress.json` now includes published Session 068 and Al-Mulk 67:5; `ayat-ownership.json` now has 129 owners, matching D1 `verse_ownership`. Al-Mulk 67:6 remains excluded because Session 069 is queued.
+
+Session 069 covers Al-Mulk 67:6 and is queued for 2026-12-04 06:00 WITA (`2026-12-03T22:00:00.000Z`). D1 readback confirms one row, `status=queued`, `validation_json={}`, `attempt_count=0`, and a 627,103-character payload. The payload contains separately authored Indonesian and English landing/reader content, the verse, one cross-reference to published owner Session 068 (Al-Mulk 67:5), and raw-base64 Indonesian/English OG PNG assets.
+
+Session 069 passed the frozen-template contract QC (10/10 repository landing pages inspected); language-specific CSS paths; canonical, reciprocal hreflang, OG/Twitter metadata and Article/BreadcrumbList schema; one-H1 and shell checks; language review; exact landing-reader article parity; owner-link checks in both surfaces; trusted-source and sacred-text checks; uniqueness; minimum lengths; and PNG signature/dimension checks. Landing HTML lengths are 13,344/13,112 characters (ID/EN); reader articles are 9,092/8,806 characters. Separate OG PNGs are 1200×630 (216,970/218,706 bytes). Sources: Bimas Islam Kemenag for the Arabic text and Indonesian translation, Quran.com Legacy for Sahih International, and Quran.com’s Ibn Kathir commentary. Browser review of #069 remains **VISUAL PENDING**.
+
+The atomic pre-insert check found no Session 069 row, no occupied 06:00 WITA slot, no active Worker run for that slot, and no owner for Al-Mulk 67:6. Immediate D1 readback confirmed exactly one queued row. Session 069 has not yet passed Worker validation or been published; its production pages and Telegram report remain pending Worker execution. Do not add its verse to the published-only registries before publication.
+---
+
 # Current Checkpoint — Session 068 Queued (2026-12-03)
 
 **D1 authority:** highest published session 067 · 1 queued session (068) · 128 published-owned ayat · frozen landing template v1.4.
