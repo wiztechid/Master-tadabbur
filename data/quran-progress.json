@@ -467,11 +467,13 @@
       "mode": "owner",
       "crossReferences": [
         {
-          "ayat": "49:6",
+          "surah": 49,
+          "ayah": 6,
           "ownerSession": 42
         },
         {
-          "ayat": "49:11",
+          "surah": 49,
+          "ayah": 11,
           "ownerSession": 5
         }
       ]
@@ -632,6 +634,20 @@
           "ownerSession": 62
         }
       ]
+    },
+    {
+      "id": 65,
+      "ayat": [
+        "67:2"
+      ],
+      "mode": "owner",
+      "crossReferences": [
+        {
+          "ayat": "59:18",
+          "ownerSession": 30
+        }
+      ]
     }
-  ]
+  ],
+  "generated": "2026-12-03"
 }
