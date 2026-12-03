@@ -1,3 +1,18 @@
+# Current Checkpoint — Session 068 Queued (2026-12-03)
+
+**D1 authority:** highest published session 067 · 1 queued session (068) · 128 published-owned ayat · frozen landing template v1.4.
+
+Session 067 (Al-Mulk 67:4) is published. D1 records `validation_json.passed=true`, `attempt_count=1`, and `published_at=2026-12-03T06:00:40Z`; the publication log confirms `telegram_sent=1`. Both production pages were opened and checked: [Indonesian](https://tadabburlife.com/tadabbur/067/) and [English](https://tadabburlife.com/en/tadabbur/067/).
+
+The repository’s previous checkpoint and registries lagged D1: the checkpoint still listed Session 067 as queued, while the progress registry stopped at Session 066 and the ownership registry had 127 verses. They are synchronized here to D1’s 128 published ownership rows. `quran-progress.json` now records 67 sessions including prior companion records, and its primary verses expand to exactly the 128 rows in `verse_ownership`. `ayat-ownership.json` contains the same 128 unique owners. Al-Mulk 67:5 remains excluded because Session 068 is queued.
+
+Session 068 covers Al-Mulk 67:5 and is queued for 2026-12-03 17:00 WITA (`2026-12-03T09:00:00.000Z`). D1 readback confirms one row, `status=queued`, `validation_json={}`, `attempt_count=0`, and a 702502-character payload. Its payload contains separate ID and EN landing/reader content, Al-Mulk 67:5, one verified cross-reference to published owner Session 067 (Al-Mulk 67:4), and separate raw-base64 OG assets.
+
+Session 068 passed the frozen-template QC (8/8 repository pages inspected); distinct ID/EN CSS paths; canonical, reciprocal hreflang, OG/Twitter metadata, Article and BreadcrumbList schema; one H1; shell order and class checks; localized UI/content review; landing-reader parity; cross-reference owner links; trusted source checks; sacred-text verification; uniqueness; minimum lengths; and PNG signature/dimensions. ID/EN landing lengths are 14,330/13,923 characters; reader lengths are 10,182/9,856. Both separate OG PNGs are exactly 1200×630. Sources: Bimas Islam Kemenag for Arabic and Indonesian translation, Quran.com Legacy for Sahih International, and Quran.com’s Ibn Kathir commentary. Browser rendering of the new #068 pages is **VISUAL PENDING**.
+
+The immediate pre-insert check found no Session 068 row, no occupied 17:00 WITA slot, no active Worker run for the slot, and no owner for Al-Mulk 67:5. The atomic insert and readback confirmed exactly one queued row; the 128-row published-only ownership registry remains unchanged for this queued verse. Session 068 is not yet published or production-verified.
+---
+
 # Current Checkpoint — Session 067 Queued (2026-12-03)
 
 **D1 authority:** highest published session 066 · 1 queued session (067) · 127 published-owned ayat · frozen landing template v1.4.
