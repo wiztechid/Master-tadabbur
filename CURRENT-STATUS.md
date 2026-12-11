@@ -1,4 +1,4 @@
-Warning: truncated output (original token count: 27740)
+> **Current D1 checkpoint — 2026-12-11:** Session 070 is published and validation passed; published-owned ayat: 131; queued sessions: 0. Registries synchronized to D1 `verse_ownership`. Session 071 has not been queued.\n\nWarning: truncated output (original token count: 27740)
 Total output lines: 1695
 
 # Current Checkpoint — Session 070 Queued (2026-12-04)
