@@ -1,18 +1,16 @@
-> **Current D1 checkpoint — 2026-12-13:** Session 071 is published; Session 072 is queued for 14:00 WITA. Published-owned ayat: 132; queued sessions: 1. Registries match D1 verse_ownership.
+> **Current D1 checkpoint — 2026-12-13:** Session 072 is published; Session 073 is queued for 17:00 WITA. Published-owned ayat: 133; queued sessions: 1. Registries match D1 verse_ownership.
 
-# Current Checkpoint — Session 072 Queued (2026-12-13)
+# Current Checkpoint — Session 073 Queued (2026-12-13)
 
-**D1 authority:** highest published session 071 · one queued session (072 for 14:00 WITA) · 132 published-owned ayat · frozen landing template v1.4.
+**D1 authority:** highest published session 072 · one queued session (073 for 17:00 WITA) · 133 published-owned ayat · frozen landing template v1.4.
 
-Session 071 (Al-Mulk 67:8) is published. D1 records `status=published`, `validation_json.passed=true`, and `published_at=2026-12-13T02:00:14.000Z`. D1 publication_log records `telegram_sent=1`. The Indonesian and English production pages were opened and visually verified: [Indonesian](https://tadabburlife.com/tadabbur/071/) · [English](https://tadabburlife.com/en/tadabbur/071/).
+Session 072 (Al-Mulk 67:9) is published. D1 records `validation_json.passed=true`, `published_at=2026-12-13T06:00:40.000Z`, and no error. The publication log records `telegram_sent=1`. Al-Mulk 67:9 is now included in both published-only registries.
 
-The repository registries had stopped at Session 070 and 131 owners. They are synchronized here to D1's 132 published owners: `quran-progress.json` includes published Session 071 and Al-Mulk 67:8; `ayat-ownership.json` matches the complete D1 `verse_ownership` map. Al-Mulk 67:9 remains excluded because Session 072 is queued.
+Session 073 covers Al-Mulk 67:10 and is queued for 2026-12-13 17:00 WITA (`2026-12-13T09:00:00.000Z`). D1 readback confirms exactly one row with `status=queued`, `validation_json={}`, `attempt_count=0`, no error, and a 293,280-character payload. It contains separate Indonesian and English landing/reader articles, one primary ayah, a cross-reference to owner Session 072 (Al-Mulk 67:9), and separate raw-base64 OG PNG assets.
 
-Session 072 covers Al-Mulk 67:9 and is queued for 2026-12-13 14:00 WITA (`2026-12-13T06:00:00.000Z`). Immediate D1 readback confirms exactly one row with `status=queued`, `validation_json={}`, `attempt_count=0`, no error, and a 369,183-character payload. It contains separately written Indonesian and English landing/reader content, one primary ayah, one cross-reference to its published owner Session 071 (Al-Mulk 67:8), and separate raw-base64 OG PNGs.
+Preflight passed frozen template v1.4 and contract QC (18/18 repository landing pages inspected): language-specific CSS paths, canonical and reciprocal hreflang, OG/Twitter metadata, Article and BreadcrumbList JSON-LD, one H1, shell/classes, language review, exact landing-reader article parity, source/legal/owner links, sacred-text verification, verse/session uniqueness, length minimums, and PNG signature/dimensions. Landing lengths are 10,584/10,222 characters (ID/EN); reader articles are 6,723/6,461 characters. Both OG PNGs are exactly 1200×630. Primary sources: Bimas Islam Kemenag for Al-Mulk 67:10 Arabic and Indonesian translation, Quran.com Legacy for Sahih International, and Quran.com’s Ibn Kathir tafsir.
 
-Preflight passed the frozen-template-v1.4 contract QC (16/16 repository landing pages inspected), language-specific stylesheet paths, canonical and reciprocal hreflang, OG/Twitter metadata, Article and BreadcrumbList JSON-LD, one H1, shell/class checks, language review, exact landing-reader article parity, legal/source/owner links, sacred-text source checks, verse/session uniqueness, minimum lengths, and PNG signature/dimensions. Landing lengths are 13,952/13,446 characters (ID/EN); reader lengths are 9,598/9,103 characters. Each OG PNG is exactly 1200×630. Primary source: Bimas Islam Kemenag for Al-Mulk 67:9 Arabic and Indonesian translation; Quran.com Legacy for Sahih International; Quran.com Ibn Kathir commentary for tafsir context.
-
-The atomic insert found no Session 072 row, no occupied 14:00 WITA slot, no active Worker run for that slot, and no existing owner for Al-Mulk 67:9. The cross-reference to Al-Mulk 67:8 resolves to owner Session 071. Worker validation/publication and Session 072 production pages are pending the scheduled run; browser review for Session 072 is **VISUAL PENDING**. Do not mark it published or add 67:9 to the ownership registries before Worker publication.
+The atomic insert found no Session 073 row, no occupied 17:00 WITA slot, no active Worker run for that slot, and no owner for Al-Mulk 67:10. Its owner cross-reference resolves to Session 072. Worker validation/publication and production URLs for Session 073 remain pending the scheduled run; browser review is **VISUAL PENDING**. Do not mark Session 073 as published or add 67:10 to the registries before Worker publication.
 
 ---
 
