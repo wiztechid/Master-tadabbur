@@ -1,16 +1,12 @@
-> **Current D1 checkpoint — 2026-12-13:** Session 072 is published; Session 073 is queued for 17:00 WITA. Published-owned ayat: 133; queued sessions: 1. Registries match D1 verse_ownership.
+> **Current D1 checkpoint — 2026-12-14:** Session 073 is published; no session is queued. Published-owned ayat: 134. Registries match D1 verse_ownership.
 
-# Current Checkpoint — Session 073 Queued (2026-12-13)
+# Current Checkpoint — Session 073 Published (2026-12-14)
 
-**D1 authority:** highest published session 072 · one queued session (073 for 17:00 WITA) · 133 published-owned ayat · frozen landing template v1.4.
+**D1 authority:** highest published session 073 · no queued sessions · 134 published-owned ayat · frozen landing template v1.4.
 
-Session 072 (Al-Mulk 67:9) is published. D1 records `validation_json.passed=true`, `published_at=2026-12-13T06:00:40.000Z`, and no error. The publication log records `telegram_sent=1`. Al-Mulk 67:9 is now included in both published-only registries.
+Session 073 (Al-Mulk 67:10) is published. D1 records `validation_json.passed=true`, `published_at=2026-12-13T09:00:24.000Z`, and no error. The publication log records `telegram_sent=1`. Al-Mulk 67:10 is included in both published-only registries. The previous checkpoint was stale and has been reconciled against D1.
 
-Session 073 covers Al-Mulk 67:10 and is queued for 2026-12-13 17:00 WITA (`2026-12-13T09:00:00.000Z`). D1 readback confirms exactly one row with `status=queued`, `validation_json={}`, `attempt_count=0`, no error, and a 293,280-character payload. It contains separate Indonesian and English landing/reader articles, one primary ayah, a cross-reference to owner Session 072 (Al-Mulk 67:9), and separate raw-base64 OG PNG assets.
-
-Preflight passed frozen template v1.4 and contract QC (18/18 repository landing pages inspected): language-specific CSS paths, canonical and reciprocal hreflang, OG/Twitter metadata, Article and BreadcrumbList JSON-LD, one H1, shell/classes, language review, exact landing-reader article parity, source/legal/owner links, sacred-text verification, verse/session uniqueness, length minimums, and PNG signature/dimensions. Landing lengths are 10,584/10,222 characters (ID/EN); reader articles are 6,723/6,461 characters. Both OG PNGs are exactly 1200×630. Primary sources: Bimas Islam Kemenag for Al-Mulk 67:10 Arabic and Indonesian translation, Quran.com Legacy for Sahih International, and Quran.com’s Ibn Kathir tafsir.
-
-The atomic insert found no Session 073 row, no occupied 17:00 WITA slot, no active Worker run for that slot, and no owner for Al-Mulk 67:10. Its owner cross-reference resolves to Session 072. Worker validation/publication and production URLs for Session 073 remain pending the scheduled run; browser review is **VISUAL PENDING**. Do not mark Session 073 as published or add 67:10 to the registries before Worker publication.
+No new session is queued in this checkpoint. The next eligible verse must be verified against D1 ownership and the current Worker slot before drafting. Do not treat an unregistered verse as available without checking D1.
 
 ---
 

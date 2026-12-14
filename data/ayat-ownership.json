@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "policy": "one-ayat-one-primary-owner",
-  "ownerCount": 133,
+  "ownerCount": 134,
   "owners": {
     "1:1": 1,
     "1:2": 1,
@@ -136,6 +136,7 @@
     "107:4": 40,
     "107:5": 40,
     "107:6": 40,
-    "107:7": 40
+    "107:7": 40,
+    "67:10": 73
   }
 }
