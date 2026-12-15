@@ -1,20 +1,20 @@
-> **Current D1 checkpoint — 2026-12-15:** Session 074 is published; Session 075 is queued for 14:00 WITA. Published-owned ayat: 135. The registries match D1 `verse_ownership`.
+> **Current D1 checkpoint — 2026-12-15:** Session 075 is published; no queued session is recorded in this checkpoint snapshot. Published-owned ayat: 136. Both registries match D1 `verse_ownership`.
 
-# Current Checkpoint — Session 075 Queued (2026-12-15)
+# Current Checkpoint — Session 075 Published (2026-12-15)
 
-**D1 authority:** highest published session 074 · one queued session (075, 14:00 WITA) · 135 published-owned ayat · frozen landing template v1.4.
+**D1 authority:** highest published session 075 · 136 published-owned ayat · frozen landing template v1.4.
 
-Session 074 (Al-Mulk 67:11) is published. D1 records `validation_json.passed=true`, `attempt_count=1`, publication at `2026-12-14T09:00:24.000Z`, and Telegram delivery in the publication log.
+Session 075 (Al-Mulk 67:12) was published by the TadabburLife Worker at `2026-12-15T06:00:40.000Z`. D1 records `validation_json.passed=true`, no validation errors, and `attempt_count=1`. The Worker cron run for `0 6 * * *` completed with one item processed. The publication log records `telegram_sent=1`.
 
-The repository registries were one published ayat behind this D1 state: `quran-progress.json` ended at Session 073 and `ayat-ownership.json` contained 134 owners. They are now synchronized to the 135 D1 rows. Session 074 owns Al-Mulk 67:11 and cross-references owner Session 073 (67:10). The queued verse Al-Mulk 67:12 remains excluded from both published-only registries.
+Both production landing routes were opened and verified: [Indonesian](https://tadabburlife.com/tadabbur/075/) and [English](https://tadabburlife.com/en/tadabbur/075/). The interactive reader was also checked in both language selections; the selected Session 075 content appeared in the requested language and linked back to the correct owner Session 074. No cross-language editorial block was observed in those selected session views.
 
-Session 075 covers Al-Mulk 67:12 and is queued for 2026-12-15 14:00 WITA (`2026-12-15T06:00:00.000Z`). D1 preflight found no row for Session 075 or the slot, no active run for the slot, and no owner for 67:12. The guarded parameter-bound insert read back exactly one queued row with `validation_json={}`, `attempt_count=0`, and a payload containing independently written Indonesian and English metadata, landing and reader HTML, the primary verse, one cross-reference to Session 074 (67:11), and separate raw-base64 PNG assets.
+The published verse is Al-Mulk 67:12; its cross-reference is 67:11, owned by Session 074. Repository registries now include 67:12 under owner Session 075. `quran-progress.json` contains 75 owner sessions; `ayat-ownership.json` contains 136 entries and matches every D1 owner pair exactly. No queued verse is included in the published-only registries.
 
-Session 075 passed the objective prequeue gates: frozen v1.4 shell and language-specific stylesheet paths; canonical and reciprocal hreflang; OG/Twitter metadata; Article and BreadcrumbList JSON-LD; one H1; language consistency; landing-reader article parity; owner link and six trust/legal destinations in both editions; verified source links and sacred Arabic text; unique session and verse ownership; minimum lengths; PNG signature and exact 1200×630 dimensions. Landing lengths are 12,195/11,725 characters (ID/EN); reader lengths are 7,954/7,535. PNG assets are 1200×630 (222,416/212,763 bytes). Sources: Qur’an Kemenag for the Arabic text and Indonesian translation, Quran.com for Sahih International, and Quran.com’s Ibn Kathir (Abridged) tafsir. Browser review remains **VISUAL PENDING**.
+Session 075’s bilingual landing/reader passed the prequeue contract and content gates. The two PNG assets passed signature and 1200×630 dimension checks. Browser review confirmed the live landing pages and selected reader content. The visible home/index shell still advertises Sessions 001–055 in portions of its static copy; the session landing and dynamic reader correctly show Session 075. This is an existing site-wide index-copy discrepancy, separate from Session 075’s live content.
 
-The newest D1-published landing and reader are Session 074. The newest representative landing files found in the repository are Session 070; the newer D1 page and repository representative were compared for their shell sequence. Where the older representative differs, the frozen v1.4 contract and active QC control the template.
+Sources: Qur’an Kemenag for the Arabic text and Indonesian translation, Quran.com for Sahih International, and Quran.com’s Ibn Kathir (Abridged) tafsir. No GitHub Actions were used.
 
-Session 075 has **not** yet passed Worker validation or been published. The active TadabburLife publisher Worker remains scheduled for the 14:00 WITA run. Production ID/EN routes and the post-publication Telegram report are pending that Worker run. Do not claim publication or add Al-Mulk 67:12 to published-only registries until D1 records successful validation and the live routes are verified.
+---
 
 ---
 

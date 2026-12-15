@@ -764,7 +764,20 @@
           "ownerSession": 73
         }
       ]
+    },
+    {
+      "id": 75,
+      "mode": "owner",
+      "ayat": [
+        "67:12"
+      ],
+      "crossReferences": [
+        {
+          "ayat": "67:11",
+          "ownerSession": 74
+        }
+      ]
     }
   ],
-  "generated": "2026-12-13"
+  "generated": "2026-12-15"
 }
