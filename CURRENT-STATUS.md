@@ -1,25 +1,26 @@
-> **Current D1 checkpoint — 2026-12-14:** Session 073 is published; Session 074 is queued for 17:00 WITA. Published-owned ayat: 134. Registries match D1 verse_ownership.
+> **Current D1 checkpoint — 2026-12-15:** Session 074 is published; Session 075 is queued for 14:00 WITA. Published-owned ayat: 135. The registries match D1 `verse_ownership`.
 
-# Current Checkpoint — Session 074 Queued (2026-12-14)
+# Current Checkpoint — Session 075 Queued (2026-12-15)
 
-**D1 authority:** highest published session 073 · one queued session (074, 17:00 WITA) · 134 published-owned ayat · frozen landing template v1.4.
+**D1 authority:** highest published session 074 · one queued session (075, 14:00 WITA) · 135 published-owned ayat · frozen landing template v1.4.
 
-Session 073 (Al-Mulk 67:10) is published. D1 records `validation_json.passed=true`, `attempt_count=1`, and publication at `2026-12-13T09:00:24.000Z`. The publication log for that session records Telegram delivery. Its verse is the published owner for Al-Mulk 67:10.
+Session 074 (Al-Mulk 67:11) is published. D1 records `validation_json.passed=true`, `attempt_count=1`, publication at `2026-12-14T09:00:24.000Z`, and Telegram delivery in the publication log.
 
-The repository's published-only registries were checked against D1 after reading the current state. `data/quran-progress.json` records published Session 073 and no queued verse; `data/ayat-ownership.json` has 134 entries, exactly matching all 134 rows in D1 `verse_ownership`. Al-Mulk 67:11 is unowned and remains excluded from both registries while Session 074 is queued.
+The repository registries were one published ayat behind this D1 state: `quran-progress.json` ended at Session 073 and `ayat-ownership.json` contained 134 owners. They are now synchronized to the 135 D1 rows. Session 074 owns Al-Mulk 67:11 and cross-references owner Session 073 (67:10). The queued verse Al-Mulk 67:12 remains excluded from both published-only registries.
 
-Session 074 covers Al-Mulk 67:11 and is queued for 2026-12-14 17:00 WITA (`2026-12-14T09:00:00.000Z`). The bound atomic insert and immediate D1 readback confirmed exactly one queued row, `validation_json={}`, `attempt_count=0`, and a 405,941-character payload. It contains separate Indonesian and English metadata, landing and reader HTML, the primary verse, one cross-reference to published owner Session 073 (Al-Mulk 67:10), and separate raw-base64 OG PNG assets.
+Session 075 covers Al-Mulk 67:12 and is queued for 2026-12-15 14:00 WITA (`2026-12-15T06:00:00.000Z`). D1 preflight found no row for Session 075 or the slot, no active run for the slot, and no owner for 67:12. The guarded parameter-bound insert read back exactly one queued row with `validation_json={}`, `attempt_count=0`, and a payload containing independently written Indonesian and English metadata, landing and reader HTML, the primary verse, one cross-reference to Session 074 (67:11), and separate raw-base64 PNG assets.
 
-Session 074 passed the frozen-template QC (20/20 repository landings inspected), language-specific stylesheet paths, canonical/hreflang, OG/Twitter metadata, Article and BreadcrumbList schemas, one-H1 and shell checks, bilingual content review, reader parity, owner and six legal-link checks, trusted-source and sacred-text checks, uniqueness, minimum lengths, and PNG signature/dimension checks. Landing HTML lengths are 12,137/11,685 characters (ID/EN); reader HTML lengths are 8,039/7,657. Separate OG PNGs are exactly 1200×630 (136,759/136,739 bytes). Sources: Qur’an Kemenag for Arabic text and Indonesian translation, Quran.com for the Sahih International translation, and Quran.com’s Ibn Kathir tafsir. Browser review remains **VISUAL PENDING**.
+Session 075 passed the objective prequeue gates: frozen v1.4 shell and language-specific stylesheet paths; canonical and reciprocal hreflang; OG/Twitter metadata; Article and BreadcrumbList JSON-LD; one H1; language consistency; landing-reader article parity; owner link and six trust/legal destinations in both editions; verified source links and sacred Arabic text; unique session and verse ownership; minimum lengths; PNG signature and exact 1200×630 dimensions. Landing lengths are 12,195/11,725 characters (ID/EN); reader lengths are 7,954/7,535. PNG assets are 1200×630 (222,416/212,763 bytes). Sources: Qur’an Kemenag for the Arabic text and Indonesian translation, Quran.com for Sahih International, and Quran.com’s Ibn Kathir (Abridged) tafsir. Browser review remains **VISUAL PENDING**.
 
-The immediate pre-insert D1 check found no Session 074 row, no row occupying the 17:00 WITA slot, no active Worker run for that slot, and no owner for Al-Mulk 67:11. A final insert guard repeated those checks, prevented session/slot/verse conflicts, and read back exactly one row.
+The newest D1-published landing and reader are Session 074. The newest representative landing files found in the repository are Session 070; the newer D1 page and repository representative were compared for their shell sequence. Where the older representative differs, the frozen v1.4 contract and active QC control the template.
 
-Session 074 has **not** yet passed Worker validation or been published. Production URLs and the Worker’s post-publication Telegram delivery remain pending its scheduled execution. Do not claim publication or add Al-Mulk 67:11 to the published-only registries until D1 shows successful validation and the live ID/EN URLs are verified.
+Session 075 has **not** yet passed Worker validation or been published. The active TadabburLife publisher Worker remains scheduled for the 14:00 WITA run. Production ID/EN routes and the post-publication Telegram report are pending that Worker run. Do not claim publication or add Al-Mulk 67:12 to published-only registries until D1 records successful validation and the live routes are verified.
 
 ---
----
 
-# Current Checkpoint — Session 069 Queued (2026-12-04)
+# Historical Checkpoints
+
+# Historical Checkpoint — Session 069 Queued (2026-12-04)
 
 **D1 authority:** highest published session 068 · one queued session (069) · 129 published-owned ayat · frozen landing template v1.4.
 
